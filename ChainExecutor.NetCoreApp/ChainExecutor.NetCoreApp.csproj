@@ -14,7 +14,7 @@
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <IncludeSymbols>True</IncludeSymbols>
     <SymbolPackageFormat>symbols.nupkg</SymbolPackageFormat>
-    <Description>一款支持链式调用、异步操作、缓存、流程追踪的通用执行框架</Description>
+    <Description>链式业务执行框架：把初始化、校验、处理、事务编排成一条可追踪、异常隔离的调用链</Description>
 	<Version>2.0.0</Version>
     <AssemblyVersion>2.0.0</AssemblyVersion>
     <FileVersion>2.0.0</FileVersion>
